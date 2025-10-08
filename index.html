@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoko's Kitchen - Lớp học nấu ăn Nhật Bản</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f0f0;
+            /* Màu nền xám nhạt */
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+
+        .header,
+        .footer {
+            background-color: #e4e2dd;
+            /* Màu nền cho header và footer */
+        }
+
+        .nav-link {
+            text-transform: lowercase;
+            padding: 8px 16px;
+            color: #6a6a6a;
+            font-weight: bold;
+            border-bottom: 3px solid transparent;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #333;
+            border-bottom-color: #c86c6c;
+            /* Màu gạch chân khi di chuột hoặc active */
+        }
+
+        .main-heading {
+            font-size: 1.25rem;
+            color: #c86c6c;
+            font-weight: bold;
+        }
+
+        .sub-heading {
+            font-size: 1rem;
+            color: #888;
+        }
+
+        .sidebar-title {
+            color: #c86c6c;
+            font-size: 1.125rem;
+            font-weight: bold;
+            padding-bottom: 8px;
+            margin-bottom: 16px;
+        }
+
+        .recipe-link {
+            color: #c86c6c;
+            text-decoration: none;
+        }
+
+        .recipe-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body class="p-4 md:p-8">
+
+    <div class="container shadow-lg">
+        <!-- Header Section -->
+        <header class="header p-6 border-b-4 border-gray-300">
+            <div class="flex items-center space-x-4">
+                <div class="w-16 h-16 bg-white border-2 border-gray-500 rounded-md flex items-center justify-center">
+                    <!-- Placeholder cho logo -->
+                    <img src="logo.png" alt="logo">
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-700 tracking-wider">YOKO'S KITCHEN</h1>
+                    <p class="text-sm text-gray-500 tracking-widest">JAPANESE COOKING CLASSES</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Bar -->
+        <nav class="border-b-2 border-gray-200">
+            <ul class="flex">
+                <li><a href="#" class="nav-link active">home</a></li>
+                <li><a href="#" class="nav-link">classes</a></li>
+                <li><a href="#" class="nav-link">catering</a></li>
+                <li><a href="#" class="nav-link">about</a></li>
+                <li><a href="#" class="nav-link">contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="p-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Left Column: Classes -->
+            <div class="md:col-span-2 space-y-8">
+                <!-- Japanese Vegetarian Course -->
+                <article class="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
+                    <div class="w-full md:w-1/3 text-center">
+                        <img src="trai1.png" alt="Bok Choy - trai1.png" class="w-full rounded-md shadow-md">
+                        <p class="text-sm text-gray-600 mt-2">Bok Choy</p>
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <h2 class="main-heading">Japanese Vegetarian</h2>
+                        <h3 class="sub-heading mb-2">Five week course in London</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            A five week introduction to traditional Japanese vegetarian meals, teaching you a selection
+                            of rice and noodle dishes.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Sauces Masterclass -->
+                <article class="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
+                    <div class="w-full md:w-1/3 text-center">
+                        <img src="trai2.png" alt="Teriyaki Sauce - trai2.png" class="w-full rounded-md shadow-md">
+                        <p class="text-sm text-gray-600 mt-2">Teriyaki Sauce</p>
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <h2 class="main-heading">Sauces Masterclass</h2>
+                        <h3 class="sub-heading mb-2">One day workshop</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            An intensive one-day course looking at how to create the most delicious sauces for use in a
+                            range of Japanese cookery.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Right Column: Sidebar -->
+            <aside class="space-y-8">
+                <!-- Popular Recipes -->
+                <section>
+                    <h3 class="sidebar-title">Popular Recipes</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="recipe-link">Yakitori (grilled chicken)</a></li>
+                        <hr>
+                        <li><a href="#" class="recipe-link">Tsukune (minced chicken patties)</a></li>
+                        <hr>
+                        <li><a href="#" class="recipe-link">Okonomiyaki (savory pancakes)</a></li>
+                        <hr>
+                        <li><a href="#" class="recipe-link">Mizutaki (chicken stew)</a></li>
+                        <hr>
+                    </ul>
+                </section>
+
+                <!-- Contact Info -->
+                <section>
+                    <h3 class="sidebar-title">Contact</h3>
+                    <address class="not-italic text-sm text-gray-700 leading-relaxed">
+                        Yoko's Kitchen<br>
+                        27 Redchurch Street<br>
+                        Shoreditch<br>
+                        London E2 7DP
+                    </address>
+                </section>
+            </aside>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer text-xs text-gray-600 p-4 mt-8">
+            &copy; 2011 Yoko's Kitchen
+        </footer>
+    </div>
+
+</body>
+
+</html>
